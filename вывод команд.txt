@@ -1,0 +1,2999 @@
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_cypress/cypress_tree.dae
+geometry_target        : Circle_030-mesh
+material_symbol        : m_pine_bark-material
+material_target        : m_pine_bark-material
+effect_target          : m_pine_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_cypress/cypress_tree.dae
+geometry_target        : Circle_030-mesh
+material_symbol        : m_cypress_distant-material
+material_target        : m_cypress_distant-material
+effect_target          : m_cypress_distant-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_cypress/cypress_tree.dae
+geometry_target        : Circle_025-mesh
+material_symbol        : cypress-material
+material_target        : cypress-material
+effect_target          : cypress-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_cypress/cypress_tree.dae
+geometry_target        : Circle_025-mesh
+material_symbol        : m_pine_bark-material
+material_target        : m_pine_bark-material
+effect_target          : m_pine_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_cypress/cypress_tree.dae
+geometry_target        : Circle_018-mesh
+material_symbol        : m_pine_bark-material
+material_target        : m_pine_bark-material
+effect_target          : m_pine_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_cypress/cypress_tree.dae
+geometry_target        : Circle_018-mesh
+material_symbol        : m_cypress_distant-material
+material_target        : m_cypress_distant-material
+effect_target          : m_cypress_distant-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_032-mesh
+material_symbol        : m_eucalyptus_merged_foliage-material
+material_target        : m_eucalyptus_merged_foliage-material
+effect_target          : m_eucalyptus_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Plane_002-mesh
+material_symbol        : m_eucalyptus_bark-material
+material_target        : m_eucalyptus_bark-material
+effect_target          : m_eucalyptus_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_031-mesh
+material_symbol        : m_eucalyptus_merged_foliage-material
+material_target        : m_eucalyptus_merged_foliage-material
+effect_target          : m_eucalyptus_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_027-mesh
+material_symbol        : m_eucalyptus_bark-material
+material_target        : m_eucalyptus_bark-material
+effect_target          : m_eucalyptus_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_027-mesh
+material_symbol        : m_eucalyptus_foliage-material
+material_target        : m_eucalyptus_foliage-material
+effect_target          : m_eucalyptus_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_027-mesh
+material_symbol        : m_eucalyptus_branches-material
+material_target        : m_eucalyptus_branches-material
+effect_target          : m_eucalyptus_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_027-mesh
+material_symbol        : m_eucalyptus_bark_02-material
+material_target        : m_eucalyptus_bark_02-material
+effect_target          : m_eucalyptus_bark_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_025-mesh
+material_symbol        : m_eucalyptus_bark-material
+material_target        : m_eucalyptus_bark-material
+effect_target          : m_eucalyptus_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_025-mesh
+material_symbol        : m_eucalyptus_foliage-material
+material_target        : m_eucalyptus_foliage-material
+effect_target          : m_eucalyptus_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_025-mesh
+material_symbol        : m_eucalyptus_branches-material
+material_target        : m_eucalyptus_branches-material
+effect_target          : m_eucalyptus_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_double.dae
+geometry_target        : Cube_025-mesh
+material_symbol        : m_eucalyptus_bark_02-material
+material_target        : m_eucalyptus_bark_02-material
+effect_target          : m_eucalyptus_bark_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_group.dae
+geometry_target        : Circle_022-mesh
+material_symbol        : m_eucalyptus_merged_foliage-material
+material_target        : m_eucalyptus_merged_foliage-material
+effect_target          : m_eucalyptus_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_group.dae
+geometry_target        : Plane_068-mesh
+material_symbol        : m_eucalyptus_bark-material
+material_target        : m_eucalyptus_bark-material
+effect_target          : m_eucalyptus_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_group.dae
+geometry_target        : Circle_021-mesh
+material_symbol        : m_eucalyptus_merged_foliage-material
+material_target        : m_eucalyptus_merged_foliage-material
+effect_target          : m_eucalyptus_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_group.dae
+geometry_target        : Circle_056-mesh
+material_symbol        : m_eucalyptus_bark-material
+material_target        : m_eucalyptus_bark-material
+effect_target          : m_eucalyptus_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_group.dae
+geometry_target        : Circle_056-mesh
+material_symbol        : m_eucalyptus_foliage-material
+material_target        : m_eucalyptus_foliage-material
+effect_target          : m_eucalyptus_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_group.dae
+geometry_target        : Circle_056-mesh
+material_symbol        : m_eucalyptus_branches-material
+material_target        : m_eucalyptus_branches-material
+effect_target          : m_eucalyptus_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_group.dae
+geometry_target        : Circle_023-mesh
+material_symbol        : m_eucalyptus_bark-material
+material_target        : m_eucalyptus_bark-material
+effect_target          : m_eucalyptus_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_group.dae
+geometry_target        : Circle_023-mesh
+material_symbol        : m_eucalyptus_foliage-material
+material_target        : m_eucalyptus_foliage-material
+effect_target          : m_eucalyptus_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_group.dae
+geometry_target        : Circle_023-mesh
+material_symbol        : m_eucalyptus_branches-material
+material_target        : m_eucalyptus_branches-material
+effect_target          : m_eucalyptus_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_036-mesh
+material_symbol        : m_eucalyptus_merged_foliage-material
+material_target        : m_eucalyptus_merged_foliage-material
+effect_target          : m_eucalyptus_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_034-mesh
+material_symbol        : m_eucalyptus_bark-material
+material_target        : m_eucalyptus_bark-material
+effect_target          : m_eucalyptus_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_033-mesh
+material_symbol        : m_eucalyptus_merged_foliage-material
+material_target        : m_eucalyptus_merged_foliage-material
+effect_target          : m_eucalyptus_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_088-mesh
+material_symbol        : m_eucalyptus_bark_02-material
+material_target        : m_eucalyptus_bark_02-material
+effect_target          : m_eucalyptus_bark_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_088-mesh
+material_symbol        : m_eucalyptus_bark-material
+material_target        : m_eucalyptus_bark-material
+effect_target          : m_eucalyptus_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_088-mesh
+material_symbol        : m_eucalyptus_foliage-material
+material_target        : m_eucalyptus_foliage-material
+effect_target          : m_eucalyptus_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_088-mesh
+material_symbol        : m_eucalyptus_branches-material
+material_target        : m_eucalyptus_branches-material
+effect_target          : m_eucalyptus_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_037-mesh
+material_symbol        : m_eucalyptus_bark-material
+material_target        : m_eucalyptus_bark-material
+effect_target          : m_eucalyptus_bark-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_037-mesh
+material_symbol        : m_eucalyptus_bark_02-material
+material_target        : m_eucalyptus_bark_02-material
+effect_target          : m_eucalyptus_bark_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_037-mesh
+material_symbol        : m_eucalyptus_foliage-material
+material_target        : m_eucalyptus_foliage-material
+effect_target          : m_eucalyptus_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall.dae
+geometry_target        : Cube_037-mesh
+material_symbol        : m_eucalyptus_branches-material
+material_target        : m_eucalyptus_branches-material
+effect_target          : m_eucalyptus_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_eucalyptus/eucalyptus_tall_distant.dae
+geometry_target        : Cube_016-mesh
+material_symbol        : m_eucalyptus_merged_foliage-material
+material_target        : m_eucalyptus_merged_foliage-material
+effect_target          : m_eucalyptus_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_098-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_098-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_098-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_097-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_097-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_097-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_099-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_099-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_099-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_096-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_096-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Circle_096-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Cylinder_002-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a.dae
+geometry_target        : Cylinder_002-mesh
+material_symbol        : leaves_strong-material
+material_target        : leaves_strong-material
+effect_target          : leaves_strong-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a_distant.dae
+geometry_target        : Circle_003-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a_distant.dae
+geometry_target        : Circle_003-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_a_distant.dae
+geometry_target        : Circle_003-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : tree_oak_bush_a200_057-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : tree_oak_bush_a200_057-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : tree_oak_bush_a200_057-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : tree_oak_bush_a200_055-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : tree_oak_bush_a200_055-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : tree_oak_bush_a200_055-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : Cylinder_004-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : tree_oak_bush_a200_056-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : tree_oak_bush_a200_056-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_b.dae
+geometry_target        : tree_oak_bush_a200_056-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : tree_oak_bush_a200_032-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : tree_oak_bush_a200_032-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : tree_oak_bush_a200_032-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : tree_oak_bush_a200_033-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : tree_oak_bush_a200_033-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : tree_oak_bush_a200_033-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : tree_oak_bush_a200_029-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : tree_oak_bush_a200_029-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : tree_oak_bush_a200_029-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_c.dae
+geometry_target        : Colmesh-1_002-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : tree_oak_bush_a200_038-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : tree_oak_bush_a200_038-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : tree_oak_bush_a200_038-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : tree_oak_bush_a200_037-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : tree_oak_bush_a200_037-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : tree_oak_bush_a200_037-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : tree_oak_bush_a200_035-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : tree_oak_bush_a200_035-mesh
+material_symbol        : oak_leaves-material
+material_target        : oak_leaves-material
+effect_target          : oak_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : tree_oak_bush_a200_035-mesh
+material_symbol        : Oak_branch_01-material
+material_target        : Oak_branch_01-material
+effect_target          : Oak_branch_01-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_oak/oak_d.dae
+geometry_target        : Colmesh-1_008-mesh
+material_symbol        : oak_trunk-material
+material_target        : oak_trunk-material
+effect_target          : oak_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_052-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_051-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_051-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_051-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_046-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_046-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_046-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_044-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_044-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_full.dae
+geometry_target        : tree_oak_bush_a200_044-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_032-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_032-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_032-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_035-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_034-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_034-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_034-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_033-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_033-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_short.dae
+geometry_target        : tree_oak_bush_a200_033-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_008-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_008-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_008-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_019-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_010-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_010-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_010-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_017-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_017-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_skirt.dae
+geometry_target        : tree_oak_bush_a200_017-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_070-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_070-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_070-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_069-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_072-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_072-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_072-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_071-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_071-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_slim.dae
+geometry_target        : tree_oak_bush_a200_071-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_080-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_080-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_080-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_079-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_079-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_079-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_073-mesh
+material_symbol        : m_fanpalm_leaves-material
+material_target        : m_fanpalm_leaves-material
+effect_target          : m_fanpalm_leaves-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_073-mesh
+material_symbol        : m_fanpalm_leaves_02-material
+material_target        : m_fanpalm_leaves_02-material
+effect_target          : m_fanpalm_leaves_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_073-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_palm/fanpalm_tall.dae
+geometry_target        : tree_oak_bush_a200_082-mesh
+material_symbol        : m_palm_trunk-material
+material_target        : m_palm_trunk-material
+effect_target          : m_palm_trunk-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_a.dae
+geometry_target        : Cube_007-mesh
+material_symbol        : leaves_thin-material
+material_target        : leaves_thin-material
+effect_target          : leaves_thin-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_a.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_099-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_a.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_099-mesh
+material_symbol        : m_creosote_foliage_green_dry_02-material
+material_target        : m_creosote_foliage_green_dry_02-material
+effect_target          : m_creosote_foliage_green_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_a.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_099-mesh
+material_symbol        : m_creosote_foliage_green_dry-material
+material_target        : m_creosote_foliage_green_dry-material
+effect_target          : m_creosote_foliage_green_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_a.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_051-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_a.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_051-mesh
+material_symbol        : m_creosote_foliage_green_dry_02-material
+material_target        : m_creosote_foliage_green_dry_02-material
+effect_target          : m_creosote_foliage_green_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_a.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_051-mesh
+material_symbol        : m_creosote_foliage_green_dry-material
+material_target        : m_creosote_foliage_green_dry-material
+effect_target          : m_creosote_foliage_green_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : Cube_008-mesh
+material_symbol        : leaves_thin-material
+material_target        : leaves_thin-material
+effect_target          : leaves_thin-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_098-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_098-mesh
+material_symbol        : m_creosote_foliage_green_dry-material
+material_target        : m_creosote_foliage_green_dry-material
+effect_target          : m_creosote_foliage_green_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_098-mesh
+material_symbol        : m_creosote_foliage_green_dry_02-material
+material_target        : m_creosote_foliage_green_dry_02-material
+effect_target          : m_creosote_foliage_green_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_098-mesh
+material_symbol        : m_creosote_foliage_dry-material
+material_target        : m_creosote_foliage_dry-material
+effect_target          : m_creosote_foliage_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_098-mesh
+material_symbol        : m_creosote_foliage_dry_02-material
+material_target        : m_creosote_foliage_dry_02-material
+effect_target          : m_creosote_foliage_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_083-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_083-mesh
+material_symbol        : m_creosote_foliage_green_dry-material
+material_target        : m_creosote_foliage_green_dry-material
+effect_target          : m_creosote_foliage_green_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_083-mesh
+material_symbol        : m_creosote_foliage_green_dry_02-material
+material_target        : m_creosote_foliage_green_dry_02-material
+effect_target          : m_creosote_foliage_green_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_083-mesh
+material_symbol        : m_creosote_foliage_dry-material
+material_target        : m_creosote_foliage_dry-material
+effect_target          : m_creosote_foliage_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_b.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_083-mesh
+material_symbol        : m_creosote_foliage_dry_02-material
+material_target        : m_creosote_foliage_dry_02-material
+effect_target          : m_creosote_foliage_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_c.dae
+geometry_target        : Cube_009-mesh
+material_symbol        : leaves_thin-material
+material_target        : leaves_thin-material
+effect_target          : leaves_thin-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_c.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_093-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_c.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_040-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_d.dae
+geometry_target        : Cube_010-mesh
+material_symbol        : leaves_thin-material
+material_target        : leaves_thin-material
+effect_target          : leaves_thin-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_d.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_7_065-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_d.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_7_065-mesh
+material_symbol        : m_creosote_foliage_dry-material
+material_target        : m_creosote_foliage_dry-material
+effect_target          : m_creosote_foliage_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_d.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_7_065-mesh
+material_symbol        : m_creosote_foliage_dry_02-material
+material_target        : m_creosote_foliage_dry_02-material
+effect_target          : m_creosote_foliage_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_d.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_7_022-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_d.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_7_022-mesh
+material_symbol        : m_creosote_foliage_dry-material
+material_target        : m_creosote_foliage_dry-material
+effect_target          : m_creosote_foliage_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_d.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_7_022-mesh
+material_symbol        : m_creosote_foliage_dry_02-material
+material_target        : m_creosote_foliage_dry_02-material
+effect_target          : m_creosote_foliage_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_distant_01.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_074-mesh
+material_symbol        : m_creosote_merged_foliage-material
+material_target        : m_creosote_merged_foliage-material
+effect_target          : m_creosote_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_distant_02.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_7_036-mesh
+material_symbol        : m_creosote_merged_foliage-material
+material_target        : m_creosote_merged_foliage-material
+effect_target          : m_creosote_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_distant_03.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_106-mesh
+material_symbol        : m_creosote_merged_foliage-material
+material_target        : m_creosote_merged_foliage-material
+effect_target          : m_creosote_merged_foliage-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_e.dae
+geometry_target        : Cube_011-mesh
+material_symbol        : leaves_thin-material
+material_target        : leaves_thin-material
+effect_target          : leaves_thin-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_e.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_077-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_e.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_077-mesh
+material_symbol        : m_creosote_foliage_green_dry_02-material
+material_target        : m_creosote_foliage_green_dry_02-material
+effect_target          : m_creosote_foliage_green_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_e.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_077-mesh
+material_symbol        : m_creosote_foliage_green_dry-material
+material_target        : m_creosote_foliage_green_dry-material
+effect_target          : m_creosote_foliage_green_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_e.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_080-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_e.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_080-mesh
+material_symbol        : m_creosote_foliage_green_dry_02-material
+material_target        : m_creosote_foliage_green_dry_02-material
+effect_target          : m_creosote_foliage_green_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_e.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_080-mesh
+material_symbol        : m_creosote_foliage_green_dry-material
+material_target        : m_creosote_foliage_green_dry-material
+effect_target          : m_creosote_foliage_green_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_f.dae
+geometry_target        : Cube_012-mesh
+material_symbol        : leaves_thin-material
+material_target        : leaves_thin-material
+effect_target          : leaves_thin-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_f.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_075-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_f.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_075-mesh
+material_symbol        : m_creosote_foliage_dry_02-material
+material_target        : m_creosote_foliage_dry_02-material
+effect_target          : m_creosote_foliage_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_f.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_075-mesh
+material_symbol        : m_creosote_foliage_dry-material
+material_target        : m_creosote_foliage_dry-material
+effect_target          : m_creosote_foliage_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_f.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_076-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_f.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_076-mesh
+material_symbol        : m_creosote_foliage_dry_02-material
+material_target        : m_creosote_foliage_dry_02-material
+effect_target          : m_creosote_foliage_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_f.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_076-mesh
+material_symbol        : m_creosote_foliage_dry-material
+material_target        : m_creosote_foliage_dry-material
+effect_target          : m_creosote_foliage_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_g.dae
+geometry_target        : Cube_013-mesh
+material_symbol        : leaves_thin-material
+material_target        : leaves_thin-material
+effect_target          : leaves_thin-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_g.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_072-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_g.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_072-mesh
+material_symbol        : m_creosote_foliage_dry-material
+material_target        : m_creosote_foliage_dry-material
+effect_target          : m_creosote_foliage_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_g.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_072-mesh
+material_symbol        : m_creosote_foliage_dry_02-material
+material_target        : m_creosote_foliage_dry_02-material
+effect_target          : m_creosote_foliage_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_g.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_058-mesh
+material_symbol        : m_creosote_dead_branches-material
+material_target        : m_creosote_dead_branches-material
+effect_target          : m_creosote_dead_branches-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_g.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_058-mesh
+material_symbol        : m_creosote_foliage_dry-material
+material_target        : m_creosote_foliage_dry-material
+effect_target          : m_creosote_foliage_dry-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+model_archive          : content/levels/west_coast_usa.zip
+model_path             : levels/west_coast_usa/art/shapes/trees/trees_shrub/shrub_g.dae
+geometry_target        : creosote_mats_mapped_Cutout_Leaf_3_058-mesh
+material_symbol        : m_creosote_foliage_dry_02-material
+material_target        : m_creosote_foliage_dry_02-material
+effect_target          : m_creosote_foliage_dry_02-effect
+binding_source         : instance_material
+parse_status           : parsed
+catalog_match_status   : unmatched
+catalog_archive        :
+catalog_path           :
+catalog_material_name  :
+catalog_map_to         :
+catalog_material_class :
+texture_references     :
+
+
+
+PS C:\Users\alexey\Documents\GitHub\earthng-plus> $csv | Where-Object { $_.match_status -eq "unmatched" } | Select-Object -First 20 | Format-List *
+PS C:\Users\alexey\Documents\GitHub\earthng-plus>
