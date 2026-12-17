@@ -2504,3 +2504,17 @@ Reviewed the committed `beamng.log` (about 1.96 MB). It records the EarthNG worl
 Confirmed the visible layers in source: the generator has separate forest understory, deadwood, flowers, fern, grass and slope-rock scatter paths; shore stones are emitted by the existing `shore.lua` / `WATER.plants` path. Some ground-cover models are stock BeamNG level assets; Flora Pack layers are conditional on installed assets.
 
 Applied a narrow fix for the reported fallen-tree/road overlap: both Flora Pack deadwood and stock fallback deadwood now reject candidate points within 10 m of mapped road edges, using the generator's existing road-segment index (`bio.roadWithin`). This avoids a second road geometry/index and leaves tree, grass, density, weights and species selectors unchanged. It is a conservative deadwood-only exclusion; unmapped paths cannot be guaranteed clear. No tests, validators, CI, benchmarks or BeamNG runs were performed. The user must install and visually verify this focused change in-game.
+
+
+## Experiment 0.1: bounded streaming cache headroom (2026-12-17)
+
+Applied only on `experiment/0.1`; `stable/0.1` remains unchanged.
+
+- Raised the native source-block LRU from 8 to 12 entries. Dense block files are typically 2-3 MB and retained as byte strings, so this is a bounded increase of roughly 8-12 MB in the game-thread cache.
+- Raised each tile-worker VM's source-block LRU from 8 to 12 entries. The cache remains bounded per worker; no worker count or slice budget was changed.
+- Raised the not-yet-consumed far-geometry cache multiplier from 1.0 to 1.25 (80,000 to 100,000 triangles and 240,000 to 300,000 vertices). This retains a little more prepared geometry to reduce eviction/rebuild churn; it does not add geometry to the renderer or increase draw calls by itself.
+- Deliberately did not enlarge decoded Lua cell/grid caches: dense decoded cells are 6-10 MB and expensive for the Lua collector to traverse.
+- Deliberately kept the worker pool at 8 and left worker time slices unchanged. Existing profiling notes show that additional worker activity can increase frame time while the game thread waits for vehicle VMs.
+- Did not increase horizon radius, terrain mesh resolution, far-tree card geometry or atlas resolution. The distant view is constrained by coarse source rasters (the far colour/elevation products use 200 m nodes, and far trees are four-triangle cards using a 256 px-per-species atlas). Extra RAM cannot manufacture missing source detail; increasing mesh/card detail may cost GPU/CPU frame time. A proper distant-visual upgrade needs a separate measured asset/LOD experiment.
+
+No tests, validators, CI, benchmarks or BeamNG runs were performed. These changes are an experimental bounded-cache hypothesis, not a measured FPS or visual-quality improvement. Compare memory, frame-time percentiles, cache evictions/rebuilds and streaming stability in-game before considering any promotion to `stable/0.1`.
