@@ -60,8 +60,9 @@ local live = liveOk and type(liveMod) == 'table' and type(liveMod.sync) == 'func
 -- delivered tile keeps only flags, while undelivered geometry is bounded by triangles/vertices.
 -- At 32 the far ring evicted itself and was rebuilt after every 250 m.
 local CELL_LIMIT, TILE_LIMIT, TRIANGLE_LIMIT, VERTEX_LIMIT, LAND_RADIUS = 32, 160, 80000, 240000, 500
--- 8: at a seam a tile reads its own region's blocks and a neighbour's (foreignCell)
-local BLOCK_LIMIT = 8
+-- 12: a modest raw-block cache increase. Block bytes are strings (cheap for Lua GC); at 2-3 MB
+-- per dense block this adds at most roughly 8-12 MB to the game-thread cache.
+local BLOCK_LIMIT = 12
 -- Prepared horizon meshes, separate from the near/far triangle budget above. The 5 km ring
 -- is the one that is scheduled; 15 km and 30 km stay off until an in-game check.
 local HORIZON_RADIUS, HORIZON_TILE_LIMIT, HORIZON_TRIANGLE_LIMIT = 5000, 96, 250000
@@ -149,7 +150,9 @@ local PATH = {seconds = 24, reach = 2500, minShare = .4, stopShare = .85, bubble
 -- buildings and trees, to SHOT.reach m, inside SHOT.nearHalf / SHOT.half degrees of the look.
 -- cache: the generator's cache of far geometry not yet taken, in TRIANGLE_LIMITs: a still's
 -- generator runs well ahead of the renderer.
-local MODE = {name = 'auto', cache = 1, shotCache = 3}
+-- Keep 25% more not-yet-consumed far geometry resident to reduce rebuild/eviction churn.
+-- This changes the bounded CPU-side cache only; it does not increase rendered detail or draw calls.
+local MODE = {name = 'auto', cache = 1.25, shotCache = 3}
 -- what a layer costs (ms of the generator, a running mean) and the generator's ms a second
 local SPEND = {road = 350, scene = 900, grass = 300, far = 120, horizon = 40, rate = 150, mix = .3}
 local GRASS = {}   -- buildTile's yield once the scene is out (AHEAD marks the road)
