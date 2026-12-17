@@ -196,16 +196,16 @@ local frameTimer = hptimer()
 -- Streaming limits; see the comments where each is used.
 -- sceneLag: s, a scene item queues as the road of a tile reached this much later (its grass 3x)
 local LIMIT = {pairsDriving = 3, pairsCatch = 6, pairsLanding = 24, plantBatch = 128, sceneLag = 3,
-  forestStep = 0.12, forestKind = 0.45, forestMax = 2500, propMax = 600,
+  forestStep = 0.12, forestKind = 1.5, forestMax = 2500, propMax = 600,
   -- A wood's fill (generator.lua VEG.layers.fill; M.fillStep): the trees a tile's cap left out
   -- wait in cells of fillCell m and are planted within fillRadius m of the place a car that has
-  -- been under fillSlow m/s (75 m/s, 270 km/h; fill can now keep pace with a fast drive) for
+  -- been under fillSlow m/s (50 km/h, as turf.lua STILL.slow; a walking pace before 21.11) for
   -- fillAfter s will be in fillLead s, the farthest from the car first, fillRate of them a pass
   -- every fillEvery s.
   -- (1.12, the user: the trees are drawn again all the time. A moving car's fill is planted from
   -- fillNear m out, where the trunks already standing hide it, to fillRadius; a standing car's
   -- (under fillStand m/s) right up to it.)
-  fillCell = 32, fillRadius = 160, fillSlow = 75, fillAfter = 1.2, fillLead = 3, fillRate = 120, fillEvery = .2,
+  fillCell = 32, fillRadius = 160, fillSlow = 13.9, fillAfter = 1.2, fillLead = 3, fillRate = 120, fillEvery = .2,
   fillNear = 75, fillStand = .7,
   -- Trees of one shape split into forestVariants^2 kinds by cells of forestCell m (0: off), and a
   -- commit takes kinds until forestLive crowns stand in them (see forestCommit)
@@ -5146,13 +5146,11 @@ function LIMIT.shareFar()
   return S.farShare % 4 == 0
 end
 
--- Forest commits while the near queue is short, and at least four times a second when it is not,
+-- Forest commits while the near queue is short, and at least once a second when it is not,
 -- so crowns are not postponed until the car stops.
 function LIMIT.shareForest()
   if not LIMIT.nearQueued() or #(S.queue or {}) < 12 then return true end
-  -- Keep the forest queue draining while driving; a one-second starvation interval
-  -- made tree crowns accumulate faster than the renderer could commit them.
-  return S.now - (S.forestCommitAt or -10) >= 0.25
+  return S.now - (S.forestCommitAt or -10) >= 1
 end
 
 -- Natively a rebuild keeps only the tiles round the car, a parked car and the traffic
