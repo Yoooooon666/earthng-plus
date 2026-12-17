@@ -199,7 +199,7 @@ local LIMIT = {pairsDriving = 3, pairsCatch = 6, pairsLanding = 24, plantBatch =
   forestStep = 0.12, forestKind = 0.45, forestMax = 2500, propMax = 600,
   -- A wood's fill (generator.lua VEG.layers.fill; M.fillStep): the trees a tile's cap left out
   -- wait in cells of fillCell m and are planted within fillRadius m of the place a car that has
-  -- been under fillSlow m/s (50 km/h, as turf.lua STILL.slow; a walking pace before 21.11) for
+  -- been under fillSlow m/s (75 m/s, 270 km/h; fill can now keep pace with a fast drive) for
   -- fillAfter s will be in fillLead s, the farthest from the car first, fillRate of them a pass
   -- every fillEvery s.
   -- (1.12, the user: the trees are drawn again all the time. A moving car's fill is planted from
@@ -5146,7 +5146,7 @@ function LIMIT.shareFar()
   return S.farShare % 4 == 0
 end
 
--- Forest commits while the near queue is short, and at least once a second when it is not,
+-- Forest commits while the near queue is short, and at least four times a second when it is not,
 -- so crowns are not postponed until the car stops.
 function LIMIT.shareForest()
   if not LIMIT.nearQueued() or #(S.queue or {}) < 12 then return true end
