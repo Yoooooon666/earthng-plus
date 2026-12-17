@@ -79,6 +79,7 @@ end
 
 local regions = {}
 local blocks, blockClock, grids = {}, 0, {}
+local BLOCK_LIMIT = 12 -- raw block strings are cheap for Lua GC; keep worker caches bounded
 local function keyOf(i, j) return string.format('%d_%d', i, j) end
 local function blocksOf(d)
   local b = type(d) == 'table' and d.blockCells
@@ -133,7 +134,7 @@ local function loadBlock(block, pause)
   pause()
   hit = {data = data, slots = cellformat.block(data), used = blockClock}
   blocks[block.path] = hit
-  evict(blocks, 8)
+  evict(blocks, BLOCK_LIMIT)
   return hit
 end
 
