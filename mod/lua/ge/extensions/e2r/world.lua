@@ -9383,7 +9383,7 @@ local function writeGroundCoverDiagnostic(payload, now)
       type = groundCoverDiagFileStarted and 'sample' or 'session',
       wallTime = os.time(), elapsed = now,
       build = payload.build, groundCover = payload.groundCover, camera = payload.camera,
-      diag = payload.diag, move = payload.move,
+      diag = payload.diag, move = payload.move, turf = payload.turf,
     }
     file:write(jsonEncode(record), '\n')
     file:close()
@@ -9424,8 +9424,33 @@ local function publishModInfo()
     end
     return nil
   end
+  local function diagnosticTail(list, limit)
+    if type(list) ~= 'table' then return {} end
+    local out = {}
+    local first = math.max(1, #list - limit + 1)
+    for i = first, #list do out[#out + 1] = list[i] end
+    return out
+  end
+  local td = turf and turf.stats and turf.stats.diag or {}
   local payload = {
     version = tostring(info.version or '0.2'),
+    turf = turf and {
+      nearGrid = tonumber(stats.nearGrid) or 0,
+      nearLog = diagnosticTail(stats.nearLog, 8),
+      groundEvents = stats.groundEvents or {},
+      groundLog = diagnosticTail(stats.groundLog, 8),
+      patchSamples = tonumber(stats.patchSamples) or 0,
+      gridMs = tonumber(stats.gridMs) or 0,
+      gridSum = tonumber(stats.gridSum) or 0,
+      gridN = tonumber(stats.gridN) or 0,
+      gatherLog = diagnosticTail(stats.gatherLog, 8),
+      gatherS = diagnosticTail(stats.gatherS, 8),
+      patchHeightOnlyChunks = tonumber(td.patchHeightOnlyChunks) or 0,
+      patchLayerOnlyChunks = tonumber(td.patchLayerOnlyChunks) or 0,
+      patchMixedChunks = tonumber(td.patchMixedChunks) or 0,
+      lastChunkHeightChanges = tonumber(td.lastChunkHeightChanges) or 0,
+      lastChunkLayerChanges = tonumber(td.lastChunkLayerChanges) or 0,
+    } or nil,
     build = tostring(info.build or 'development'),
     -- The in-game MOD INFO panel is intentionally Russian regardless of the game's UI language.
     status = info.status and (info.status.uk or info.status.en) or '',
