@@ -9381,7 +9381,7 @@ local function writeGroundCoverDiagnostic(payload, now)
     local file = assert(io.open(path, mode))
     local record = {
       type = groundCoverDiagFileStarted and 'sample' or 'session',
-      diagnosticsVersion = 2,
+      diagnosticsVersion = 3,
       wallTime = os.time(), elapsed = now,
       build = payload.build, groundCover = payload.groundCover, camera = payload.camera,
       diag = payload.diag, move = payload.move, turf = payload.turf,
@@ -9438,6 +9438,7 @@ local function publishModInfo()
     turf = turf and {
       nearGrid = tonumber(stats.nearGrid) or 0,
       nearLog = diagnosticTail(stats.nearLog, 8),
+      nearPatchLog = diagnosticTail(stats.nearPatchLog, 12),
       groundEvents = stats.groundEvents or {},
       groundLog = diagnosticTail(stats.groundLog, 8),
       patchSamples = tonumber(stats.patchSamples) or 0,
