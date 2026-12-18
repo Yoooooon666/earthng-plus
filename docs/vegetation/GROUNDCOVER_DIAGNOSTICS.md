@@ -79,11 +79,11 @@ Close BeamNG before installing and restart it after replacing the mod. Keep the 
 
 ## 5. What the diagnostic build records
 
-The diagnostic schema is marked with `diagnosticsVersion = 2` in the JSONL record. The intent is to capture a bounded tail of recent events rather than grow the log without limit.
+The diagnostic schema is marked with `diagnosticsVersion = 2` in the JSONL record. The intent is to capture a bounded tail of recent events rather than grow the log without limit. The near-patch trace is capped at 120 events in memory and exports its latest 12 entries per JSONL sample.
 
 Expected telemetry groups:
 
-- `nearGrid` and the most recent `nearLog` entries: near-cover grid activity.
+- `nearGrid` and the most recent `nearLog` entries: completed near-cover grid updates.\n- `nearPatchLog`: bounded chunk lifecycle trace with `start`, `enter`, periodic `progress`, and `done` events. Unlike `nearLog`, it can capture a chunk while its samples are still being processed, including cases where no `updateGrid` completion has happened yet.
 - `groundEvents` and the most recent `groundLog` entries: GroundCover lifecycle/event activity.
 - `patchSamples`, `gridMs`, `gridSum`, `gridN`: patch/grid timing and sample counts.
 - `gatherLog` and `gatherS`: recent gather activity and summary.
