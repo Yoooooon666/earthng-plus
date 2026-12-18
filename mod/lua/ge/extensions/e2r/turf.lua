@@ -79,10 +79,10 @@ M.PATCH = true
 -- samples a side of a chunk updateGrid is asked for: an updateGrid of 32 (64 m) was 25-30 ms of
 -- the frame (out/perf p10-a: turfPatch=4, two chunks, 52-59 ms of Lua), the grass regrown on the CPU
 M.PATCH_CHUNK = 16
-M.PATCH_CALLS = 3000 -- engine calls (a sample's height and layer) a frame at most
--- and ms of them a frame: a call is ~45 us in the game (out/perf p7-w: 2146 calls, 97 ms of Lua in
--- one frame); a chunk's samples go on in the next frame, its updateGrid once they are all in
-M.PATCH_MS = 2
+M.PATCH_CALLS = 6000 -- engine calls (a sample's height and layer) a frame at most
+-- Keep patch work bounded on ordinary frames, but let a real backlog drain faster.
+-- The adaptive limits below raise this to 5-6 ms and 6-8 chunks only while queued work is large.
+M.PATCH_MS = 3
 M.PATCH_MAX = 60000  -- samples that differ: beyond, the block is written again
 -- In diff mode, moveDiff computes which nearby chunks changed between the old and new block.
 -- A moved block still uses the established .ter/postApply path. That path invalidates the complete
@@ -100,7 +100,7 @@ M.PATCH_MAX = 60000  -- samples that differ: beyond, the block is written again
 -- after a move they are regrown in local chunks once the car stands (STILL.stand / standFor).
 -- M.stale marks a move since the last still-layer refresh.
 M.MOVE = 'diff'
-M.GROW_CHUNKS = 2
+M.GROW_CHUNKS = 4
 M.GROW_REACH = 260
 M.GRID_MATERIALS = false
 -- the block's layers (earthng/turf_art.py LAYERS, the same order): its layer map holds index - 1
@@ -1621,6 +1621,15 @@ local function patchStep()
   local spent = false
   local growMax = M.GROUND and M.GROUND_SET.grow or M.GROW_CHUNKS
   local callMax, msMax = M.PATCH_CALLS, M.PATCH_MS
+  -- A fixed two-chunk/two-ms budget could not keep up with the incoming patch stream:
+  -- the last drive accumulated 2,208 chunks. Spend more CPU only while there is backlog,
+  -- with a hard ceiling so a large terrain arrival cannot monopolize a frame.
+  local queued = math.max(0, #P.chunks - (P.i or 1) + 1)
+  if queued > 512 then
+    growMax, callMax, msMax = math.max(growMax, 8), math.max(callMax, 9000), math.max(msMax, 6)
+  elseif queued > 128 then
+    growMax, callMax, msMax = math.max(growMax, 6), math.max(callMax, 7500), math.max(msMax, 5)
+  end
   if M.landing then growMax, callMax, msMax = M.LANDING.grow, M.LANDING.calls, M.LANDING.patchMs end
   while P.i <= #P.chunks and calls < callMax and grown < growMax and not spent do
     local c = P.chunks[P.i]
