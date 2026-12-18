@@ -79,7 +79,7 @@ Close BeamNG before installing and restart it after replacing the mod. Keep the 
 
 ## 5. What the diagnostic build records
 
-The diagnostic schema is marked with `diagnosticsVersion = 2` in the JSONL record. The intent is to capture a bounded tail of recent events rather than grow the log without limit. The near-patch trace is capped at 120 events in memory and exports its latest 12 entries per JSONL sample.
+The diagnostic schema is marked with `diagnosticsVersion = 3` in the JSONL record. The intent is to capture a bounded tail of recent events rather than grow the log without limit. The near-patch trace is capped at 120 events in memory and exports its latest 12 entries per JSONL sample.
 
 Expected telemetry groups:
 
