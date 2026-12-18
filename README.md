@@ -1,5 +1,31 @@
 # EarthNG
 
+## Developer checkout: install a branch (Windows PowerShell)
+
+For changes made in this repository, update the existing checkout and run `install.py` from its root. Do not clone a second copy for every update.
+
+**Current GroundCover investigation build:**
+
+```powershell
+cd "$env:USERPROFILE\Documents\GitHub\earthng-plus"
+git fetch origin
+git switch diagnostics/groundcover-telemetry
+git pull --ff-only origin diagnostics/groundcover-telemetry
+python install.py
+```
+
+**Return to the stable build:**
+
+```powershell
+git fetch origin
+git switch stable/0.2
+git pull --ff-only origin stable/0.2
+python install.py
+```
+
+Close BeamNG before installing and restart it afterwards. The diagnostic branch adds logging for the grass/GroundCover investigation; it is not a confirmed fix. Keep it separate from `stable/0.2`. See [GroundCover diagnostics](docs/vegetation/GROUNDCOVER_DIAGNOSTICS.md).
+
+
 Drive through real places in BeamNG.drive. EarthNG builds roads, buildings and
 terrain from OpenStreetMap and elevation data as you drive.
 
