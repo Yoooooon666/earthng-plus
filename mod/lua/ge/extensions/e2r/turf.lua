@@ -571,6 +571,19 @@ local function note(kind)
   end
 end
 
+-- Bounded lifecycle trace for the patch chunk currently closest to the vehicle.
+-- Unlike nearLog (written only after updateGrid), this records entry and in-progress work.
+local function nearPatchEvent(kind, P, c, j, listCount, distance)
+  stats.nearPatchLog = stats.nearPatchLog or {}
+  if #stats.nearPatchLog >= 120 then table.remove(stats.nearPatchLog, 1) end
+  local rect = string.format('%d,%d-%d,%d', c[1], c[2], c[3], c[4])
+  stats.nearPatchLog[#stats.nearPatchLog + 1] = string.format(
+    '%s@%.1f v%.0f d%.0f i%d/%d s%d/%d h%d l%d %s',
+    kind, M.now or 0, (M.speed or 0) * 3.6, distance or -1,
+    P.i or 0, #P.chunks, j or 0, listCount or 0,
+    P.chunkHeightChanges or 0, P.chunkLayerChanges or 0, rect)
+end
+
 -- A slow, guarded snapshot of the actual scene objects. The counters alone cannot tell whether
 -- the GroundCover objects still exist with the expected runtime fields after a TerrainBlock move.
 local function snapshotGroundCovers(now)
@@ -1615,14 +1628,24 @@ local function patchStep()
     local listCount = #list
     local j = P.j or 1
     if j == 1 then
-      -- (a chunk near the car: what changed in it, for the report's turf.nearLog)
-      local q = M.carP
-      local cx, cy = block.x0 + (c[1] + c[3]) * M.SQUARE / 2, block.y0 + (c[2] + c[4]) * M.SQUARE / 2
-      P.near = q and (cx - q.x) ^ 2 + (cy - q.y) ^ 2 < M.NEAR_GRID ^ 2
-        and {new = 0, gone = 0, dz = 0, lay = 0, d = math.sqrt((cx - q.x) ^ 2 + (cy - q.y) ^ 2)} or nil
+      P.near, P.nearLastLogAt = nil, nil
       P.chunkHeightChanges, P.chunkLayerChanges = 0, 0
     end
+    -- Re-check proximity on every patchStep, not just when the chunk starts. The car can
+    -- enter a chunk while its samples are being processed over several frames.
+    local q = M.carP
+    local cx, cy = block.x0 + (c[1] + c[3]) * M.SQUARE / 2, block.y0 + (c[2] + c[4]) * M.SQUARE / 2
+    local distance = q and math.sqrt((cx - q.x) ^ 2 + (cy - q.y) ^ 2) or nil
+    if distance and distance < M.NEAR_GRID and not P.near then
+      P.near = {new = 0, gone = 0, dz = 0, lay = 0, d = distance}
+      nearPatchEvent(j == 1 and 'start' or 'enter', P, c, j, listCount, distance)
+      P.nearLastLogAt = M.now or 0
+    end
     local NR = P.near
+    if NR and (M.now or 0) - (P.nearLastLogAt or -10) >= 1 then
+      nearPatchEvent('progress', P, c, j, listCount, distance or NR.d)
+      P.nearLastLogAt = M.now or 0
+    end
     while j <= listCount do
       local k = list[j]
       local x, y = k % N, floor(k / N)
@@ -1672,6 +1695,7 @@ local function patchStep()
       diag.lastUpdateGridAt = M.now or 0
       diag.lastGridRect = string.format('%d,%d-%d,%d', c[1], c[2], c[3], c[4])
       if NR then
+        nearPatchEvent('done', P, c, listCount, listCount, NR.d)
         stats.nearGrid = (stats.nearGrid or 0) + 1
         stats.nearLog = stats.nearLog or {}
         if #stats.nearLog >= 120 then table.remove(stats.nearLog, 1) end
