@@ -12,6 +12,7 @@ Start with the [player README](../README.md). Repository instructions are in [AG
 | [CROWDS_AND_PACKS.md](CROWDS_AND_PACKS.md) | Pedestrians and vehicle traffic |
 | [KNOCKDOWN.md](KNOCKDOWN.md) | Knockable street objects |
 | [FLORA.md](FLORA.md) | Real species by natural zone, the wood's layers, the FoliMesh flora pack |
+| [vegetation/GROUNDCOVER_DIAGNOSTICS.md](vegetation/GROUNDCOVER_DIAGNOSTICS.md) | GroundCover/grass disappearance investigation, telemetry, safe test procedure and branch installation |
 | [ESTONIA.md](ESTONIA.md) | Estonian data sources and credits |
 | [RELEASE_CHECK.md](RELEASE_CHECK.md) | Release verification and performance |
 | [NATIVE_MODS.md](NATIVE_MODS.md) | Planet and country packs |
