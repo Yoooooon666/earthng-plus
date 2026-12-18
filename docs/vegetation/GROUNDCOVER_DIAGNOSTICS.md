@@ -131,6 +131,13 @@ The render counters are per-object samples, not global totals. Use lifecycle eve
 
 ## 9. Current status
 
-The current branch is a telemetry/instrumentation branch, not a behavior fix. Its purpose is to make the next in-game report useful enough to distinguish object lifecycle failures, terrain invalidation, patch backlog and missing diagnostic coverage.
+The branch now includes a first evidence-based throughput change in addition to telemetry:
 
-Next decision should be based on the JSONL captured from this branch. Avoid speculative behavior changes before that evidence is available.
+- Normal patch budget: up to 4 chunks, 6,000 sample engine calls and about 3 ms per frame.
+- Backlog above 128 chunks: at least 6 chunks, 7,500 calls and about 5 ms per frame.
+- Backlog above 512 chunks: at least 8 chunks, 9,000 calls and about 6 ms per frame.
+- The adaptive ceiling is applied only to in-place patch work. The separate landing budget remains unchanged.
+
+The last captured run processed 10,541 chunks in about 370 seconds, averaged about 0.42 ms per updateGrid, and peaked at 2,208 queued chunks. The previous fixed limit was 2 chunks / 2 ms per frame. The new limits are intended to increase drain capacity substantially while retaining a bounded frame-time ceiling; they are not a guarantee of 90% completion until measured in-game.
+
+This is a behavior change, not a confirmed fix. Verify both queue depth and frame-time impact in BeamNG. If the queue still grows, use the next log to compare incoming chunk rate with completed chunk rate rather than increasing budgets blindly.
