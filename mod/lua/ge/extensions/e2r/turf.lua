@@ -695,7 +695,8 @@ function M.groundNote(kind, g)
   local half = (g.n - 1) * g.step / 2
   local d = math.sqrt((g.x0 + half - q.x) ^ 2 + (g.y0 + half - q.y) ^ 2)
   stats.groundLog = stats.groundLog or {}
-  if #stats.groundLog < 200 then stats.groundLog[#stats.groundLog + 1] = string.format('%s@%.1f/%.0f', kind, M.now or 0, d) end
+  if #stats.groundLog >= 200 then table.remove(stats.groundLog, 1) end
+  stats.groundLog[#stats.groundLog + 1] = string.format('%s@%.1f/%.0f', kind, M.now or 0, d)
 end
 -- A near tile's grid arrives (world.lua, from its road or native.lua REMOTE.ground). True: taken.
 function M.takeGround(key, grid)
@@ -1619,6 +1620,7 @@ local function patchStep()
       local cx, cy = block.x0 + (c[1] + c[3]) * M.SQUARE / 2, block.y0 + (c[2] + c[4]) * M.SQUARE / 2
       P.near = q and (cx - q.x) ^ 2 + (cy - q.y) ^ 2 < M.NEAR_GRID ^ 2
         and {new = 0, gone = 0, dz = 0, lay = 0, d = math.sqrt((cx - q.x) ^ 2 + (cy - q.y) ^ 2)} or nil
+      P.chunkHeightChanges, P.chunkLayerChanges = 0, 0
     end
     local NR = P.near
     while j <= listCount do
@@ -1627,6 +1629,8 @@ local function patchStep()
       local hr, ohr = hs[y + 1], old[y + 1]
       local hk, hOld = byte(hr, 2 * x + 1) + byte(hr, 2 * x + 2) * 256, byte(ohr, 2 * x + 1) + byte(ohr, 2 * x + 2) * 256
       local lk, olk = byte(ls[y + 1], x + 1), byte(oldLayers[y + 1], x + 1)
+      if hOld ~= hk then P.chunkHeightChanges = (P.chunkHeightChanges or 0) + 1 end
+      if olk ~= lk then P.chunkLayerChanges = (P.chunkLayerChanges or 0) + 1 end
       if NR then
         if hOld == 0 and hk ~= 0 then NR.new = NR.new + 1
         elseif hk == 0 and hOld ~= 0 then NR.gone = NR.gone + 1
@@ -1652,6 +1656,15 @@ local function patchStep()
       local a, b = vec3(c[1], c[2], 0), vec3(c[3], c[4], 0)
       -- (a block that is drawn shows its layers: they are told too)
       if P.layersDirty and (M.GRID_MATERIALS or M.GROUND) then tb:updateGridMaterials(a, b) end
+      local hc, lc = P.chunkHeightChanges or 0, P.chunkLayerChanges or 0
+      if hc > 0 and lc == 0 then
+        diag.patchHeightOnlyChunks = (diag.patchHeightOnlyChunks or 0) + 1
+      elseif hc == 0 and lc > 0 then
+        diag.patchLayerOnlyChunks = (diag.patchLayerOnlyChunks or 0) + 1
+      elseif hc > 0 and lc > 0 then
+        diag.patchMixedChunks = (diag.patchMixedChunks or 0) + 1
+      end
+      diag.lastChunkHeightChanges, diag.lastChunkLayerChanges = hc, lc
       local before = clock and clock:stop()
       tb:updateGrid(a, b)
       diag.updateGridCalls = (diag.updateGridCalls or 0) + 1
@@ -1661,10 +1674,9 @@ local function patchStep()
       if NR then
         stats.nearGrid = (stats.nearGrid or 0) + 1
         stats.nearLog = stats.nearLog or {}
-        if #stats.nearLog < 120 then
-          stats.nearLog[#stats.nearLog + 1] = string.format('%s%.1f d%.0f n%d g%d z%.2f l%d', P.refresh and 'R' or 'P',
-            M.now or 0, NR.d, NR.new, NR.gone, NR.dz, NR.lay)
-        end
+        if #stats.nearLog >= 120 then table.remove(stats.nearLog, 1) end
+        stats.nearLog[#stats.nearLog + 1] = string.format('%s%.1f d%.0f n%d g%d z%.2f l%d', P.refresh and 'R' or 'P',
+          M.now or 0, NR.d, NR.new, NR.gone, NR.dz, NR.lay)
       end
       calls, grown = calls + 2, grown + 1
       -- (the block's rows stay as they were until the patch is all in: a move gathered meanwhile
