@@ -9381,6 +9381,7 @@ local function writeGroundCoverDiagnostic(payload, now)
     local file = assert(io.open(path, mode))
     local record = {
       type = groundCoverDiagFileStarted and 'sample' or 'session',
+      diagnosticsVersion = 2,
       wallTime = os.time(), elapsed = now,
       build = payload.build, groundCover = payload.groundCover, camera = payload.camera,
       diag = payload.diag, move = payload.move, turf = payload.turf,
